@@ -1,1 +1,12 @@
-{}
+{
+  "users": {
+    "rizz": {
+      "pass": "60510304734f3617:d57e08188d3535010098624d05fe994ad47f12b5fd5b843a8b9914195120717e",
+      "role": "admin",
+      "max": 9999,
+      "created": 1796460631583
+    }
+  },
+  "entries": [],
+  "announcements": []
+}
